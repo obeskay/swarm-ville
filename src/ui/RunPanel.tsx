@@ -56,7 +56,7 @@ const StepRow = ({
           <div className="step-card__title-row">
             <strong>{step.label}</strong>
             {step.attempt > 0 && (
-              <span className="step-card__revision-badge" title={`Revisión ${step.attempt}`}>
+              <span className="step-card__revision-badge" title={`Revision ${step.attempt}`}>
                 <RotateCcw size={10} /> Rev {step.attempt}
               </span>
             )}
@@ -113,7 +113,7 @@ const StepRow = ({
 
           {(step.output || step.error) && (
             <details className="step-card__raw-details">
-              <summary>Ver salida técnica completa</summary>
+              <summary>Full output</summary>
               <pre>{step.error ?? step.output}</pre>
             </details>
           )}
@@ -127,7 +127,7 @@ export const RunPanel = ({ run, agents, onClose, onChatWithAgent }: Props) => {
   const byId = new Map(agents.map((agent) => [agent.id, agent]));
 
   return (
-    <section className="panel run-panel-aesthetic" aria-label="Progreso de la ejecución">
+    <section className="panel run-panel-aesthetic" aria-label="Run progress">
       {/* Header */}
       <header className="run-panel__header">
         <div className="run-panel__status-wrap">
@@ -139,7 +139,7 @@ export const RunPanel = ({ run, agents, onClose, onChatWithAgent }: Props) => {
           </span>
         </div>
 
-        <button type="button" className="icon" onClick={onClose} aria-label="Cerrar panel">
+        <button type="button" className="icon" onClick={onClose} aria-label="Close panel">
           <X size={15} />
         </button>
       </header>
@@ -164,8 +164,8 @@ export const RunPanel = ({ run, agents, onClose, onChatWithAgent }: Props) => {
 
       {/* Footer */}
       <footer className="run-panel__foot">
-        <span>{run.steps.length} fases completadas</span>
-        <span>{run.revisions > 0 ? `${run.revisions} revisiones` : "Passed en primer ciclo"}</span>
+        <span>{run.steps.length} {run.steps.length === 1 ? "step" : "steps"} done</span>
+        <span>{run.revisions > 0 ? `${run.revisions} ${run.revisions === 1 ? "revision" : "revisions"}` : "Passed first time"}</span>
       </footer>
     </section>
   );

@@ -52,7 +52,7 @@ export const AgentSpawnerDock = ({
             type="button"
             className="dock-collapse-btn"
             onClick={() => setCollapsed(!collapsed)}
-            aria-label={collapsed ? "Expandir dock" : "Minimizar dock"}
+            aria-label={collapsed ? "Expand dock" : "Collapse dock"}
           >
             {collapsed ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
           </button>
@@ -73,7 +73,7 @@ export const AgentSpawnerDock = ({
                   if (isActive) onSelectAgent(arch.id);
                   else onSpawnAgent(arch.id);
                 }}
-                title="Arrastra y suelta en el mapa para spawnear o asignar"
+                title="Drag onto the map to spawn or assign"
               >
                 <div className="spawner-card__drag-handle">
                   <Grab size={11} />
