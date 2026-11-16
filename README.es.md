@@ -12,6 +12,14 @@ Cinco agentes, cinco cuartos, un pueblo. Mira el bucle mientras ocurre, en vez d
 
 </div>
 
+<div align="center">
+
+<img src="docs/media/town.gif" alt="SwarmVille con un objetivo: planifica, construye, el revisor lo regresa una vez, pasa y se verifica" width="100%">
+
+<sub>Un objetivo con el proveedor <code>mock</code> sin conexión, grabado de la app en marcha: planear, construir, el revisor pide cambios, construir de nuevo, pasa, verificar.</sub>
+
+</div>
+
 ---
 
 ## El problema

@@ -12,6 +12,14 @@
 
 </div>
 
+<div align="center">
+
+<img src="docs/media/town.gif" alt="SwarmVille 运行一个目标：规划、构建，审查退回一次，随后通过并验证" width="100%">
+
+<sub>使用离线 <code>mock</code> 提供方运行一个目标，录制自正在运行的应用：规划、构建、审查要求修改、再次构建、通过、验证。</sub>
+
+</div>
+
 ---
 
 ## 问题在哪

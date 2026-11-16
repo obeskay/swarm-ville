@@ -12,6 +12,14 @@ English · [Español](README.es.md) · [中文](README.zh-CN.md)
 
 </div>
 
+<div align="center">
+
+<img src="docs/media/town.gif" alt="SwarmVille running one objective: the planner, builder and reviewer take turns, the reviewer sends it back once, then it passes and is verified" width="100%">
+
+<sub>One objective on the offline <code>mock</code> provider, recorded from the running app: plan, build, review says revise, build again, pass, verify.</sub>
+
+</div>
+
 ---
 
 ## The problem
